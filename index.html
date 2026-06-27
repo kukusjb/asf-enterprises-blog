@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASF Enterprises, LLC — Friends of the Real Estate Community</title>
+<meta name="description" content="Agency Service Fulfillment Enterprises, LLC provides customized solutions for your administrative, accounting, finance, escrow, and human resource needs.">
+
+<!-- SEO -->
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://asfenterprises.com/">
+
+<!-- Open Graph -->
+<meta property="og:title" content="ASF Enterprises, LLC — Friends of the Real Estate Community">
+<meta property="og:description" content="Escrow reconciliation, accounting, payroll and back-office services for title agents and real estate agencies.">
+<meta property="og:url" content="https://asfenterprises.com/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://asfenterprises.com/ASF_logo.jpg">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "ASF Enterprises, LLC",
+  "description": "Escrow reconciliation, accounting, payroll, and administrative services for title agents and real estate agencies.",
+  "url": "https://asfenterprises.com",
+  "telephone": "+17279544951",
+  "email": "info@asfenterprises.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "710 N. Jefferson St",
+    "addressLocality": "Monticello",
+    "addressRegion": "FL",
+    "postalCode": "32344",
+    "addressCountry": "US"
+  },
+  "areaServed": "United States",
+  "serviceType": ["Escrow Reconciliation", "Accounting", "Payroll", "Title Agency Consulting"]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" as="style">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --black: #111311;
+    --charcoal: #1C1F1C;
+    --charcoal-mid: #242824;
+    --green: #3A7A3A;
+    --green-bright: #4A9A4A;
+    --green-light: #5BB85B;
+    --green-muted: rgba(58,122,58,0.12);
+    --green-border: rgba(58,122,58,0.3);
+    --cream: #F5F7F5;
+    --white: #FFFFFF;
+    --gray: #6B7280;
+    --light-gray: #E5E8E5;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--cream);
+    color: var(--black);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { text-decoration: none; color: inherit; }
+
+  /* ── NAV ── */
+  nav {
+    background: var(--charcoal-mid);
+    padding: 0 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 68px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .logo-nav { display: flex; align-items: center; gap: 10px; }
+
+  .logo-leaf { width: 38px; height: 38px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .logo-leaf svg { width: 32px; height: 32px; }
+
+  .logo-text {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: rgba(255,255,255,0.95);
+    letter-spacing: 0.2px;
+    line-height: 1.3;
+  }
+  .logo-text span {
+    display: block;
+    font-size: 11px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.45);
+    letter-spacing: 0.8px;
+  }
+
+  .nav-links { display: flex; gap: 32px; list-style: none; }
+  .nav-links a {
+    font-size: 13px;
+    font-weight: 400;
+    color: rgba(255,255,255,0.55);
+    letter-spacing: 0.3px;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--white); }
+
+  .nav-cta {
+    background: var(--green);
+    color: var(--white);
+    padding: 9px 20px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    transition: background 0.2s;
+    white-space: nowrap;
+    display: inline-block;
+  }
+  .nav-cta:hover { background: var(--green-bright); }
+
+  /* Mobile nav toggle */
+  .nav-hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 4px;
+    background: none;
+    border: none;
+  }
+  .nav-hamburger span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: rgba(255,255,255,0.7);
+    border-radius: 2px;
+    transition: all 0.3s;
+  }
+
+  .mobile-menu {
+    display: none;
+    background: var(--charcoal);
+    padding: 16px 24px 24px;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .mobile-menu a {
+    font-size: 15px;
+    color: rgba(255,255,255,0.7);
+    padding: 10px 0;
+    border-bottom: 0.5px solid rgba(255,255,255,0.07);
+    display: block;
+    transition: color 0.2s;
+  }
+  .mobile-menu a:last-child { border-bottom: none; }
+  .mobile-menu a:hover { color: var(--white); }
+  .mobile-menu.open { display: flex; }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--black);
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    padding: 90px 48px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-bg-leaf {
+  position: absolute;
+  right: 80px;        /* pull it in from the edge */
+  top: 75%;
+  transform: translateY(-50%);
+  width: 600px;       /* control the size here */
+  height: 600px;
+  opacity: 0.8;
+  pointer-events: none;
+  border-radius: 8px; /* optional, softens the edges */
+  overflow: hidden;
+}
+
+.hero-bg-leaf img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+  .hero-inner { max-width: 780px; position: relative; z-index: 1; }
+
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 28px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--green-light);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .hero-eyebrow::before { content: ''; width: 28px; height: 1px; background: var(--green-light); }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(50px, 7vw, 88px);
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1.0;
+    letter-spacing: -1px;
+    margin-bottom: 24px;
+  }
+  .hero h1 em { color: var(--green-light); font-style: normal; }
+
+  .hero-sub {
+    font-size: 17px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.7;
+    max-width: 520px;
+    margin-bottom: 40px;
+  }
+
+  .hero-actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+
+  .btn-primary {
+    background: var(--green);
+    color: var(--white);
+    padding: 14px 28px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.4px;
+    transition: background 0.2s;
+    display: inline-block;
+  }
+  .btn-primary:hover { background: var(--green-bright); }
+
+  .btn-ghost {
+    color: rgba(255,255,255,0.5);
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: color 0.2s;
+  }
+  .btn-ghost:hover { color: var(--white); }
+  .btn-ghost::after { content: '→'; transition: transform 0.2s; display: inline-block; }
+  .btn-ghost:hover::after { transform: translateX(4px); }
+
+  /* ── STATS BAR ── */
+  .stats-bar {
+    background: var(--charcoal-mid);
+    padding: 32px 48px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 24px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+
+  .stat { text-align: center; }
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 700;
+    color: var(--green-light);
+    line-height: 1;
+  }
+  .stat-label {
+    font-size: 11px;
+    font-weight: 400;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 0.5px;
+    margin-top: 6px;
+    text-transform: uppercase;
+    max-width: 140px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.4;
+  }
+
+  /* ── SECTIONS ── */
+  .section { padding: 80px 48px; }
+
+  .eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--green);
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 4vw, 44px);
+    font-weight: 700;
+    color: var(--black);
+    line-height: 1.15;
+  }
+
+  .section-sub {
+    font-size: 15px;
+    color: var(--gray);
+    line-height: 1.7;
+    max-width: 520px;
+    margin-top: 14px;
+  }
+
+  /* ── SERVICES INTRO ── */
+  .services-intro {
+    background: var(--cream);
+    padding: 80px 48px 40px;
+  }
+
+  /* ── SERVICES GRID ── */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    background: var(--light-gray);
+  }
+
+  .service-card {
+    background: var(--white);
+    padding: 36px 32px;
+    transition: background 0.22s;
+    cursor: default;
+  }
+  .service-card:hover { background: var(--black); }
+
+  .service-icon {
+    width: 44px;
+    height: 44px;
+    background: var(--green-muted);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    transition: background 0.22s;
+    flex-shrink: 0;
+  }
+  .service-card:hover .service-icon { background: rgba(91,184,91,0.15); }
+
+  .service-icon svg {
+    width: 20px;
+    height: 20px;
+    stroke: var(--green);
+    fill: none;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .service-card:hover .service-icon svg { stroke: var(--green-light); }
+
+  .service-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--black);
+    margin-bottom: 10px;
+    transition: color 0.22s;
+    line-height: 1.3;
+  }
+  .service-card:hover h3 { color: var(--white); }
+
+  .service-card p {
+    font-size: 13px;
+    color: var(--gray);
+    line-height: 1.65;
+    transition: color 0.22s;
+  }
+  .service-card:hover p { color: rgba(255,255,255,0.5); }
+
+  /* ── WHY ASF ── */
+  .why-section {
+    background: var(--black);
+    padding: 80px 48px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+  }
+
+  .why-list { list-style: none; margin-top: 32px; display: flex; flex-direction: column; gap: 20px; }
+
+  .why-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+  }
+  .why-item:last-child { border-bottom: none; padding-bottom: 0; }
+
+  .why-dot {
+    width: 6px;
+    height: 6px;
+    background: var(--green-light);
+    border-radius: 50%;
+    margin-top: 7px;
+    flex-shrink: 0;
+  }
+
+  .why-text { font-size: 14px; color: rgba(255,255,255,0.6); line-height: 1.65; }
+  .why-text strong { color: var(--white); font-weight: 500; }
+
+  .why-callout {
+    background: rgba(58,122,58,0.1);
+    border: 1px solid rgba(58,122,58,0.3);
+    border-radius: 8px;
+    padding: 44px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .why-callout-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 80px;
+    font-weight: 900;
+    color: var(--green-light);
+    line-height: 1;
+  }
+
+  .why-callout-label { font-size: 14px; color: rgba(255,255,255,0.45); line-height: 1.65; }
+  .why-callout-label strong { display: block; font-size: 19px; color: var(--white); font-weight: 500; margin-bottom: 8px; }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials { background: var(--cream); padding: 80px 48px; }
+
+  .testi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 52px;
+  }
+
+  .testi-card {
+    background: var(--white);
+    border: 0.5px solid var(--light-gray);
+    border-radius: 8px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .quote-mark {
+    font-family: 'Playfair Display', serif;
+    font-size: 56px;
+    color: var(--green);
+    line-height: 0.6;
+    margin-bottom: 6px;
+  }
+
+  .testi-text { font-size: 14px; color: #374151; line-height: 1.78; flex: 1; }
+
+  .testi-author { border-top: 0.5px solid var(--light-gray); padding-top: 16px; }
+  .author-name { font-weight: 600; font-size: 14px; color: var(--black); }
+  .author-role { font-size: 12px; color: var(--gray); margin-top: 3px; }
+
+  /* ── CONTACT ── */
+  .contact-section {
+    background: var(--charcoal);
+    padding: 80px 48px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: start;
+  }
+
+  .contact-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+
+  .contact-info p { font-size: 14px; color: rgba(255,255,255,0.45); line-height: 1.7; margin-bottom: 28px; }
+
+  .contact-details { display: flex; flex-direction: column; gap: 14px; }
+
+  .contact-row { display: flex; align-items: flex-start; gap: 12px; }
+  .contact-row svg {
+    width: 16px; height: 16px;
+    stroke: var(--green-light);
+    fill: none;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .contact-row span { font-size: 14px; color: rgba(255,255,255,0.6); line-height: 1.5; }
+
+  .friends-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--green-muted);
+    border: 0.5px solid var(--green-border);
+    border-radius: 4px;
+    padding: 8px 14px;
+    margin-top: 28px;
+  }
+  .friends-badge svg {
+    width: 14px; height: 14px;
+    stroke: var(--green-light);
+    fill: none;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .friends-badge span { font-size: 12px; color: var(--green-light); font-weight: 500; letter-spacing: 0.3px; }
+
+  /* ── CONTACT FORM ── */
+  .contact-form {
+    background: rgba(255,255,255,0.04);
+    border: 0.5px solid rgba(255,255,255,0.1);
+    border-radius: 8px;
+    padding: 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+  .form-field { display: flex; flex-direction: column; gap: 6px; }
+  .form-field label {
+    font-size: 11px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+  }
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    background: rgba(255,255,255,0.05);
+    border: 0.5px solid rgba(255,255,255,0.12);
+    border-radius: 4px;
+    padding: 10px 12px;
+    font-size: 14px;
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    width: 100%;
+    outline: none;
+    transition: border-color 0.2s;
+    -webkit-appearance: none;
+  }
+  .form-field input::placeholder,
+  .form-field textarea::placeholder { color: rgba(255,255,255,0.2); }
+  .form-field input:focus,
+  .form-field select:focus,
+  .form-field textarea:focus { border-color: var(--green-bright); }
+  .form-field select { cursor: pointer; color: rgba(255,255,255,0.4); }
+  .form-field select option { background: var(--charcoal); color: var(--white); }
+  .form-field textarea { resize: vertical; min-height: 96px; }
+
+  .form-submit {
+    background: var(--green);
+    color: var(--white);
+    border: none;
+    padding: 13px 24px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: background 0.2s;
+    width: 100%;
+    letter-spacing: 0.3px;
+  }
+  .form-submit:hover { background: var(--green-bright); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--black);
+    padding: 28px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 0.5px solid rgba(255,255,255,0.07);
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .footer-copy { font-size: 12px; color: rgba(255,255,255,0.3); }
+
+  .footer-links { display: flex; gap: 24px; }
+  .footer-links a { font-size: 12px; color: rgba(255,255,255,0.3); transition: color 0.2s; }
+  .footer-links a:hover { color: rgba(255,255,255,0.7); }
+
+   /* ── BLOG PREVIEW ── */
+  .blog-section { background: var(--white); padding: 80px 48px; }
+
+  .blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 52px;
+  }
+
+  .blog-card {
+    background: var(--cream);
+    border: 0.5px solid var(--light-gray);
+    border-radius: 8px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    transition: box-shadow 0.2s, transform 0.2s;
+  }
+  .blog-card:hover { box-shadow: 0 8px 32px rgba(0,0,0,0.08); transform: translateY(-2px); }
+
+  .blog-tag {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--green);
+    background: var(--green-muted);
+    border: 0.5px solid var(--green-border);
+    border-radius: 3px;
+    padding: 3px 8px;
+    display: inline-block;
+    width: fit-content;
+  }
+
+  .blog-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--black);
+    line-height: 1.3;
+  }
+
+  .blog-card p {
+    font-size: 13px;
+    color: var(--gray);
+    line-height: 1.65;
+    flex: 1;
+  }
+
+  .blog-read-more {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--green);
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: gap 0.2s;
+    margin-top: 4px;
+  }
+  .blog-card:hover .blog-read-more { gap: 9px; }
+  .blog-read-more::after { content: '→'; }
+
+  .blog-view-all {
+    display: flex;
+    justify-content: center;
+    margin-top: 44px;
+  }
+  .btn-outline {
+    border: 1.5px solid var(--green);
+    color: var(--green);
+    padding: 12px 28px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    transition: background 0.2s, color 0.2s;
+    display: inline-block;
+  }
+  .btn-outline:hover { background: var(--green); color: var(--white); }
+
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    nav { padding: 0 24px; }
+    .nav-links, .nav-cta { display: none; }
+    .nav-hamburger { display: flex; }
+
+    .hero { padding: 60px 24px; min-height: auto; }
+    .hero-bg-leaf { display: none; }
+
+    .stats-bar { padding: 24px; gap: 20px; }
+    .stat-num { font-size: 26px; }
+
+    .services-intro { padding: 60px 24px 32px; }
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+
+    .why-section { padding: 60px 24px; grid-template-columns: 1fr; gap: 40px; }
+    .why-callout { padding: 32px; }
+    .why-callout-num { font-size: 60px; }
+
+    .testimonials { padding: 60px 24px; }
+    .testi-grid { grid-template-columns: 1fr; }
+
+    .contact-section { padding: 60px 24px; grid-template-columns: 1fr; gap: 40px; }
+
+    footer { padding: 24px; }
+  }
+
+  @media (max-width: 560px) {
+    .hero h1 { font-size: 42px; }
+    .services-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .stats-bar { flex-direction: column; align-items: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <div class="logo-nav">
+    <img src="navlogo.png" alt="ASF Enterprises, LLC" height="44">
+    <div class="logo-text">ASF Enterprises, LLC
+      <span>Friends of the Real Estate Community</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#why">About</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Get in touch</a>
+  <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#why" onclick="closeMobile()">About</a>
+  <a href="#testimonials" onclick="closeMobile()">Testimonials</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+  <a href="tel:+17279544951" onclick="closeMobile()" style="color: #5BB85B;">(727) 954-4951</a>
+</div>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-bg-leaf" aria-hidden="true">
+  <img src="jars.png" alt="">
+</div>
+<div class="hero-inner">
+  <!-- Hidden but crawlable H1 for SEO -->
+  <h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">
+    Escrow Reconciliation &amp; Data Call &amp; Back-Office Services for Title Agencies — ASF Enterprises, LLC
+  </h1>
+
+  <div class="hero-eyebrow">Accounting · Escrow · Administrative Services · HR Services</div>
+  <h2 style="font-family:'Playfair Display',serif;font-size:clamp(50px,7vw,88px);font-weight:900;color:var(--white);line-height:1.0;letter-spacing:-1px;margin-bottom:24px;">
+    Everything<br>non-revenue.<br><em style="color:var(--green-light);font-style:normal;">Handled.</em>
+  </h2>
+    <p class="hero-sub">If it isn't generating revenue you shouldn't be doing it.ASF Enterprises partners with title agents and real estate agencies to manage the back-office work that matters — so you can stay focused on what actually grows your business.</p>
+    <div class="hero-actions">
+      <a href="#services" class="btn-primary">Explore our services</a>
+      <a href="#contact" class="btn-ghost">Talk to our team</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── STATS ── -->
+<div class="stats-bar">
+  <div class="stat">
+    <div class="stat-num">30%</div>
+    <div class="stat-label">Average savings in accounting costs</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">20+</div>
+    <div class="stat-label">Clients moved to better banking platforms</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">Since 2009</div>
+    <div class="stat-label">Trusted by title agencies</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">100%</div>
+    <div class="stat-label">Favorable audit track record</div>
+  </div>
+</div>
+
+<!-- ── SERVICES ── -->
+<div id="services" class="services-intro">
+  <div class="eyebrow">What we do</div>
+  <h2 class="section-title">A full back-office,<br>without the overhead.</h2>
+  <p class="section-sub">From all financial accounting needs to escrow reconciliation, to payroll and beyond — we cover every non-revenue function so nothing slips through the cracks.</p>
+</div>
+
+<div class="services-grid">
+
+    <div class="service-card">
+    <div class="service-icon">
+      <svg viewBox="0 0 24 24"><path d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+    </div>
+    <h3>Full accounting services</h3>
+    <p>Comprehensive bookkeeping and accounting for title agencies and attorneys — accurate, timely, and industry-specific.</p>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">
+      <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+    </div>
+    <h3>Complete escrow reconciliation</h3>
+    <p>Full monthly reconciliation with a confirmed track record of favorable underwriter audits — well-versed with all software — unmatched in the industry.</p>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">
+      <svg viewBox="0 0 24 24"><path d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+    </div>
+    <h3>Escheat processes &amp; reporting</h3>
+    <p>We manage every aspect of unclaimed property compliance and reporting so you stay on the right side of state regulations.</p>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">
+      <svg viewBox="0 0 24 24"><path d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+    </div>
+    <h3>Escrow account clean-up</h3>
+    <p>Messy escrow accounts holding you back? We untangle stale items, close out old files, and get your books clean and current.</p>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">
+      <svg viewBox="0 0 24 24"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+    </div>
+    <h3>Finance &amp; strategic advice</h3>
+    <p>Industry-specific financial reports, pro-formas, banking administration assistance, and strategic guidance to help you make sound decisions with confidence.</p>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">
+      <svg viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+    </div>
+    <h3>Payroll &amp; benefits</h3>
+    <p>End-to-end payroll processing, HR support, and benefits administration — your people operations, fully managed.</p>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">
+      <svg viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg>
+    </div>
+    <h3>Financial and escrow software analysis</h3>
+    <p>Software analysis, timekeeping training, and full data submission support — every aspect handled for you.</p>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">
+      <svg viewBox="0 0 24 24"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+    </div>
+    <h3>Consulting services</h3>
+    <p>Thinking of starting a title agency? or amending your current agency?Our consultants guide you through every decision with real-world experience.</p>
+  </div>
+
+</div>
+
+<!-- ── WHY ASF ── -->
+<section id="why" class="why-section">
+  <div class="why-content">
+    <div class="eyebrow" style="color: var(--green-light);">Why ASF</div>
+    <h2 class="section-title" style="color: var(--white);">We pay for ourselves.</h2>
+    <ul class="why-list">
+      <li class="why-item">
+        <div class="why-dot"></div>
+        <div class="why-text"><strong>Fraction of the cost of an employee.</strong> Skip hiring overhead, benefits, and training — experienced professionals at a fraction of the price.</div>
+      </li>
+      <li class="why-item">
+        <div class="why-dot"></div>
+        <div class="why-text"><strong>Better banking, proven.</strong> ASF has moved more than 20 clients to more economical and efficient banking platforms.</div>
+      </li>
+      <li class="why-item">
+        <div class="why-dot"></div>
+        <div class="why-text"><strong>Pay only for what you need.</strong> Services are priced by need — no bloated retainers, no unused features.</div>
+      </li>
+      <li class="why-item">
+        <div class="why-dot"></div>
+        <div class="why-text"><strong>Backup for small offices.</strong> Whether it's a busy period or a coverage gap, ASF acts as your trusted safety net.</div>
+      </li>
+    </ul>
+  </div>
+  <div class="why-callout">
+    <div class="why-callout-num">30%</div>
+    <div class="why-callout-label">
+      <strong>Average accounting savings</strong>
+      ASF saved clients an average of 30% in accounting services — without sacrificing quality or compliance.
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ── -->
+<section id="testimonials" class="testimonials">
+  <div class="eyebrow">Testimonials</div>
+  <h2 class="section-title">What title agencies say about us.</h2>
+  <div class="testi-grid">
+
+    <div class="testi-card">
+      <div class="quote-mark">"</div>
+      <p class="testi-text">Ginny and her team have managed our payroll, accounting, health insurance, and escrow management since 2009. They go above and beyond in all areas, freeing me and my staff up to focus on other aspects of our company.</p>
+      <div class="testi-author">
+        <div class="author-name">Dave Kwasny</div>
+        <div class="author-role">Owner/Partner · Greater Macomb Title</div>
+      </div>
+    </div>
+
+    <div class="testi-card">
+      <div class="quote-mark">"</div>
+      <p class="testi-text">I truly consider Ginny an extension of my agency. Her communication with me and my staff has been flawless. I can't imagine not having her as a part of my day-to-day operations since 2009.</p>
+      <div class="testi-author">
+        <div class="author-name">David M. Balsam</div>
+        <div class="author-role">Agency Owner · Premier Lakeshore Title Agency</div>
+      </div>
+    </div>
+
+    <div class="testi-card">
+      <div class="quote-mark">"</div>
+      <p class="testi-text">The level of professionalism exceeds all others. I know with ASF that the accuracy and confidentiality of my information is always protected. I would highly recommend them to anyone in this industry.</p>
+      <div class="testi-author">
+        <div class="author-name">Cherie L. Vasquez</div>
+        <div class="author-role">Affiliate Manager · Hometown One Title</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── BLOG PREVIEW ── -->
+<section id="resources" class="blog-section">
+  <div class="eyebrow">Resources</div>
+  <h2 class="section-title">Insights for title professionals.</h2>
+  <p class="section-sub">Practical guidance on escrow, banking, and running a title agency — from people who do this every day.</p>
+  <div class="blog-grid">
+
+    <div class="blog-card">
+      <span class="blog-tag">Escrow Reconciliation</span>
+      <h3>How to Choose an Escrow Reconciliation Service</h3>
+      <p>Not all reconciliation providers are the same. Here's what to look for — and what red flags to avoid — when selecting a partner for your title agency.</p>
+      <a href="how-to-choose-escrow-reconciliation-service.html" class="blog-read-more">Read article</a>
+    </div>
+
+    <div class="blog-card">
+      <span class="blog-tag">Starting a Title Agency</span>
+      <h3>5 Signs Your Escrow Accounts Need a Clean-Up</h3>
+      <p>Stale items, mystery balances, and old open files are more common than you'd think. Here's how to spot the warning signs — before your next underwriter audit does it for you.</p>
+      <a href="5-signs-your-escrow-accounts-need-a-clean-up.html" class="blog-read-more">Read article</a>
+    </div>
+
+    <div class="blog-card">
+      <span class="blog-tag">Banking & Finance</span>
+      <h3>Are You Paying Too Much for Your Escrow Banking?</h3>
+      <p>Many title agencies are on outdated banking arrangements that cost them thousands a year. Here's how to evaluate your current setup and what to switch to.</p>
+      <a href="are-you-paying-too-much-for-escrow-banking.html" class="blog-read-more">Read article</a>
+    </div>
+
+  </div>
+  <div class="blog-view-all">
+    <a href="blog.html" class="btn-outline">View all resources</a>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact" class="contact-section">
+  <div class="contact-info">
+    <div class="eyebrow" style="color: var(--green-light);">Contact</div>
+    <h2>Let's find you money.</h2>
+    <p>Tell us about your agency and we'll build a package that fits your needs and budget. Pricing is based on service — you only pay for what you use.</p>
+    <div class="contact-details">
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+        <span><a href="tel:+17279544951" style="color: inherit;">(727) 954-4951</a> office &nbsp;·&nbsp; (727) 498-7393 Fax &nbsp;·&nbsp; (850) 519-1108 Cell</span>
+      </div>
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+        <span><a href="mailto:info@asfenterprises.com" style="color: inherit;">info@asfenterprises.com &nbsp;·&nbsp; gself@asfenterprises.com</a></span>
+      </div>
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        <span>710 N. Jefferson St, Monticello, FL 32344</span>
+      </div>
+    </div>
+    <div class="friends-badge">
+      <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Friends of the Real Estate Community</span>
+    </div>
+  </div>
+
+  <div class="contact-form">
+  <form action="https://formspree.io/f/mnjkdqzr" method="POST">
+    <div class="form-row">
+      <div class="form-field">
+        <label for="fname">First name</label>
+        <input type="text" id="fname" name="fname" placeholder="Jane" autocomplete="given-name">
+      </div>
+      <div class="form-field">
+        <label for="lname">Last name</label>
+        <input type="text" id="lname" name="lname" placeholder="Smith" autocomplete="family-name">
+      </div>
+    </div>
+    <div class="form-field">
+      <label for="company">Company</label>
+      <input type="text" id="company" name="company" placeholder="Premier Title Agency">
+    </div>
+    <div class="form-field">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="jane@titleagency.com" autocomplete="email">
+    </div>
+    <div class="form-field">
+      <label for="service">Service interest</label>
+      <select id="service" name="service">
+        <option value="" disabled selected>Select a service…</option>
+        <option value="escrow">Escrow reconciliation</option>
+        <option value="escheat">Escheat processes &amp; reporting</option>
+        <option value="cleanup">Escrow account clean-up</option>
+        <option value="finance">Finance &amp; strategic advice</option>
+        <option value="payroll">Payroll &amp; benefits</option>
+        <option value="datacall">Data call reporting</option>
+        <option value="accounting">Full accounting services</option>
+        <option value="consulting">Consulting services</option>
+        <option value="multiple">Multiple / not sure</option>
+      </select>
+    </div>
+    <div class="form-field">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Tell us a bit about your agency and what you need..."></textarea>
+    </div>
+    <button type="submit" class="form-submit">Send message</button>
+  </form>
+</div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-copy">© 2026 ASF Enterprises LLC &nbsp;·&nbsp; Monticello, FL</div>
+  <div class="footer-links">
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#why">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#">Log in</a>
+  </div>
+</footer>
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  hamburger.addEventListener('click', () => {
+    mobileMenu.classList.toggle('open');
+  });
+
+  function closeMobile() {
+    mobileMenu.classList.remove('open');
+  }
+
+  function handleSubmit() {
+    const btn = document.querySelector('.form-submit');
+    btn.textContent = 'Message sent!';
+    btn.style.background = '#3A7A3A';
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.textContent = 'Send message';
+      btn.style.background = '';
+      btn.disabled = false;
+    }, 3000);
+  }
+
+  // Smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
