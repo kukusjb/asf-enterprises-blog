@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Resources — ASF Enterprises, LLC</title>
 <meta name="description" content="Practical insights on escrow reconciliation, starting a title agency, and banking for real estate professionals. From ASF Enterprises, LLC.">
@@ -11,45 +12,46 @@
 <meta property="og:description" content="Practical insights on escrow reconciliation, starting a title agency, and banking for real estate professionals.">
 <meta property="og:url" content="https://asfenterprises.com/blog.html">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://asfenterprises.com/ASF_logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
   :root {
-    --black: #111311;
-    --charcoal: #1C1F1C;
-    --charcoal-mid: #242824;
+    --black: #1A1F1A;
+    --charcoal: #252A25;
+    --charcoal-mid: #2E342E;
     --green: #3A7A3A;
     --green-bright: #4A9A4A;
     --green-light: #5BB85B;
-    --green-muted: rgba(58,122,58,0.12);
-    --green-border: rgba(58,122,58,0.3);
-    --cream: #F5F7F5;
+    --green-muted: rgba(58,122,58,0.10);
+    --green-border: rgba(58,122,58,0.25);
+    --cream: #F7F4EE;
+    --warm-white: #FDFAF5;
     --white: #FFFFFF;
-    --gray: #6B7280;
-    --light-gray: #E5E8E5;
+    --gray: #6B7060;
+    --light-gray: #E8E4DA;
+    --warm-tan: #EDE8DC;
   }
 
   html { scroll-behavior: smooth; }
-  body { font-family: 'Inter', sans-serif; background: var(--cream); color: var(--black); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+  body { font-family: 'Source Sans 3', sans-serif; background: var(--cream); color: var(--black); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
   a { text-decoration: none; color: inherit; }
 
   /* ── NAV ── */
   nav { background: var(--charcoal-mid); padding: 0 48px; display: flex; align-items: center; justify-content: space-between; height: 68px; position: sticky; top: 0; z-index: 100; }
   .logo-nav { display: flex; align-items: center; gap: 10px; }
-  .logo-leaf { width: 38px; height: 38px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-  .logo-leaf svg { width: 32px; height: 32px; }
-  .logo-text { font-family: 'Inter', sans-serif; font-weight: 600; font-size: 14px; color: rgba(255,255,255,0.95); letter-spacing: 0.2px; line-height: 1.3; }
-  .logo-text span { display: block; font-size: 11px; font-weight: 300; color: rgba(255,255,255,0.45); letter-spacing: 0.8px; }
-  .nav-links { display: flex; gap: 32px; list-style: none; }
-  .nav-links a { font-size: 13px; font-weight: 400; color: rgba(255,255,255,0.55); letter-spacing: 0.3px; transition: color 0.2s; }
+  .logo-text { font-family: 'Lora', serif; font-weight: 600; font-size: 15px; color: rgba(255,255,255,0.95); letter-spacing: 0.1px; line-height: 1.35; }
+  .logo-text span { display: block; font-family: 'Source Sans 3', sans-serif; font-size: 11px; font-weight: 300; color: rgba(255,255,255,0.5); letter-spacing: 0.5px; }
+  .nav-links { display: flex; gap: 28px; list-style: none; }
+  .nav-links a { font-size: 14px; font-weight: 400; color: rgba(255,255,255,0.6); letter-spacing: 0.1px; transition: color 0.2s; }
   .nav-links a:hover, .nav-links a.active { color: var(--white); }
-  .nav-cta { background: var(--green); color: var(--white); padding: 9px 20px; border-radius: 4px; font-size: 13px; font-weight: 500; letter-spacing: 0.3px; transition: background 0.2s; white-space: nowrap; display: inline-block; }
+  .nav-cta { background: var(--green); color: var(--white); padding: 9px 22px; border-radius: 24px; font-size: 13px; font-weight: 500; letter-spacing: 0.2px; transition: background 0.2s; white-space: nowrap; display: inline-block; }
   .nav-cta:hover { background: var(--green-bright); }
   .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; background: none; border: none; }
-  .nav-hamburger span { display: block; width: 22px; height: 2px; background: rgba(255,255,255,0.7); border-radius: 2px; }
+  .nav-hamburger span { display: block; width: 22px; height: 2px; background: rgba(255,255,255,0.7); border-radius: 2px; transition: all 0.3s; }
   .mobile-menu { display: none; background: var(--charcoal); padding: 16px 24px 24px; flex-direction: column; gap: 4px; }
   .mobile-menu a { font-size: 15px; color: rgba(255,255,255,0.7); padding: 10px 0; border-bottom: 0.5px solid rgba(255,255,255,0.07); display: block; transition: color 0.2s; }
   .mobile-menu a:last-child { border-bottom: none; }
@@ -57,31 +59,16 @@
   .mobile-menu.open { display: flex; }
 
   /* ── PAGE HEADER ── */
-  .page-header {
-    background: var(--black);
-    padding: 72px 48px 64px;
-    position: relative;
-    overflow: hidden;
-  }
-  .page-header::after {
-    content: '';
-    position: absolute;
-    right: -40px;
-    top: -40px;
-    width: 320px;
-    height: 320px;
-    border-radius: 50%;
-    background: rgba(58,122,58,0.06);
-    pointer-events: none;
-  }
+  .page-header { background: var(--black); padding: 72px 48px 64px; position: relative; overflow: hidden; }
+  .page-header::after { content: ''; position: absolute; right: -40px; top: -40px; width: 320px; height: 320px; border-radius: 50%; background: rgba(58,122,58,0.05); pointer-events: none; }
   .page-header-inner { max-width: 640px; position: relative; z-index: 1; }
-  .eyebrow { font-size: 11px; font-weight: 600; color: var(--green-light); letter-spacing: 2.5px; text-transform: uppercase; margin-bottom: 12px; }
-  .page-header h1 { font-family: 'Playfair Display', serif; font-size: clamp(32px, 5vw, 52px); font-weight: 900; color: var(--white); line-height: 1.1; margin-bottom: 16px; }
-  .page-header p { font-size: 16px; font-weight: 300; color: rgba(255,255,255,0.55); line-height: 1.7; max-width: 480px; }
+  .eyebrow { font-size: 12px; font-weight: 500; color: var(--green-light); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px; }
+  .page-header h1 { font-family: 'Lora', serif; font-size: clamp(30px, 5vw, 48px); font-weight: 700; color: var(--white); line-height: 1.15; margin-bottom: 16px; }
+  .page-header p { font-size: 17px; font-weight: 300; color: rgba(255,255,255,0.55); line-height: 1.75; max-width: 480px; }
 
   /* ── FILTER TABS ── */
-  .filter-bar { background: var(--white); padding: 0 48px; border-bottom: 0.5px solid var(--light-gray); display: flex; gap: 0; overflow-x: auto; }
-  .filter-tab { font-size: 13px; font-weight: 500; color: var(--gray); padding: 18px 20px; border-bottom: 2px solid transparent; white-space: nowrap; cursor: pointer; transition: color 0.2s, border-color 0.2s; background: none; border-top: none; border-left: none; border-right: none; font-family: 'Inter', sans-serif; }
+  .filter-bar { background: var(--warm-white); padding: 0 48px; border-bottom: 1px solid var(--light-gray); display: flex; gap: 0; overflow-x: auto; }
+  .filter-tab { font-family: 'Source Sans 3', sans-serif; font-size: 14px; font-weight: 400; color: var(--gray); padding: 18px 20px; border-bottom: 2px solid transparent; white-space: nowrap; cursor: pointer; transition: color 0.2s, border-color 0.2s; background: none; border-top: none; border-left: none; border-right: none; }
   .filter-tab:hover { color: var(--black); }
   .filter-tab.active { color: var(--green); border-bottom-color: var(--green); }
 
@@ -91,23 +78,22 @@
   .blog-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
+    gap: 20px;
   }
 
   .blog-card {
-    background: var(--white);
-    border: 0.5px solid var(--light-gray);
-    border-radius: 8px;
-    padding: 32px;
+    background: var(--warm-white);
+    border: 1px solid var(--light-gray);
+    border-radius: 14px;
+    padding: 28px;
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 12px;
     transition: box-shadow 0.2s, transform 0.2s;
   }
-  .blog-card:hover { box-shadow: 0 8px 32px rgba(0,0,0,0.08); transform: translateY(-2px); }
+  .blog-card:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.08); transform: translateY(-2px); }
 
   .blog-card.featured {
-    grid-column: span 3;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 40px;
@@ -115,40 +101,52 @@
     padding: 40px;
     background: var(--black);
     border-color: transparent;
+    border-radius: 14px;
+  }
+  .blog-card.featured.featured-visible {
+    grid-column: span 3;
   }
 
   .blog-tag {
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: 2px;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
     text-transform: uppercase;
     color: var(--green);
     background: var(--green-muted);
     border: 0.5px solid var(--green-border);
-    border-radius: 3px;
-    padding: 3px 8px;
+    border-radius: 20px;
+    padding: 3px 10px;
     display: inline-block;
     width: fit-content;
   }
-  .blog-card.featured .blog-tag { color: var(--green-light); background: rgba(91,184,91,0.12); border-color: rgba(91,184,91,0.25); }
+  .blog-card.featured .blog-tag { color: var(--green-light); background: rgba(91,184,91,0.10); border-color: rgba(91,184,91,0.22); }
 
   .blog-card h2 {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Lora', serif;
     font-size: 22px;
     font-weight: 700;
     color: var(--black);
     line-height: 1.3;
   }
-  .blog-card.featured h2 { font-size: 30px; color: var(--white); }
+  .blog-card.featured h2 { font-size: 28px; color: var(--white); }
 
-  .blog-card p { font-size: 13px; color: var(--gray); line-height: 1.7; flex: 1; }
-  .blog-card.featured p { color: rgba(255,255,255,0.55); font-size: 14px; }
+  .blog-card p { font-size: 14px; color: var(--gray); line-height: 1.68; flex: 1; }
+  .blog-card.featured p { color: rgba(255,255,255,0.55); font-size: 15px; }
 
-  .blog-meta { font-size: 11px; color: var(--gray); letter-spacing: 0.3px; }
-  .blog-card.featured .blog-meta { color: rgba(255,255,255,0.3); }
+  .blog-meta { font-size: 12px; color: var(--gray); letter-spacing: 0.2px; }
+  .blog-card.featured .blog-meta { color: rgba(255,255,255,0.28); }
+
+  .blog-card h3 {
+    font-family: 'Lora', serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--black);
+    line-height: 1.35;
+  }
 
   .blog-read-more {
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 500;
     color: var(--green);
     display: inline-flex;
@@ -162,38 +160,36 @@
   .blog-read-more::after { content: '→'; }
 
   .featured-label {
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: 2px;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
     text-transform: uppercase;
-    color: rgba(255,255,255,0.3);
-    margin-bottom: 4px;
+    color: rgba(255,255,255,0.28);
+    margin-bottom: 8px;
   }
 
   .featured-visual {
-    background: rgba(58,122,58,0.1);
-    border: 1px solid rgba(58,122,58,0.2);
-    border-radius: 6px;
-    height: 220px;
     display: flex;
     align-items: center;
     justify-content: center;
+    height: 180px;
   }
-  .featured-visual svg { width: 64px; height: 64px; stroke: var(--green-light); fill: none; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; opacity: 0.6; }
+  .featured-visual svg {
+    width: 120px;
+    height: 120px;
+    stroke: var(--green-light);
+    fill: none;
+    stroke-width: 1;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    opacity: 0.18;
+  }
 
   /* ── CTA STRIP ── */
-  .cta-strip {
-    background: var(--charcoal-mid);
-    padding: 52px 48px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 32px;
-    flex-wrap: wrap;
-  }
-  .cta-strip-text h3 { font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
-  .cta-strip-text p { font-size: 14px; color: rgba(255,255,255,0.45); line-height: 1.6; max-width: 460px; }
-  .btn-primary { background: var(--green); color: var(--white); padding: 13px 26px; border-radius: 4px; font-size: 14px; font-weight: 500; letter-spacing: 0.3px; transition: background 0.2s; display: inline-block; }
+  .cta-strip { background: var(--charcoal-mid); padding: 48px 48px; display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+  .cta-strip-text h3 { font-family: 'Lora', serif; font-size: 26px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+  .cta-strip-text p { font-size: 15px; color: rgba(255,255,255,0.45); line-height: 1.65; max-width: 460px; }
+  .btn-primary { background: var(--green); color: var(--white); padding: 13px 28px; border-radius: 28px; font-size: 15px; font-weight: 500; letter-spacing: 0.2px; transition: background 0.2s; display: inline-block; }
   .btn-primary:hover { background: var(--green-bright); }
 
   /* ── FOOTER ── */
@@ -212,7 +208,7 @@
     .filter-bar { padding: 0 24px; }
     .blog-main { padding: 40px 24px 60px; }
     .blog-grid { grid-template-columns: 1fr; }
-    .blog-card.featured { grid-column: span 1; grid-template-columns: 1fr; }
+    .blog-card.featured, .blog-card.featured.featured-visible { grid-column: span 1; grid-template-columns: 1fr; }
     .featured-visual { display: none; }
     .cta-strip { padding: 40px 24px; flex-direction: column; align-items: flex-start; }
     footer { padding: 24px; }
@@ -272,7 +268,7 @@
   <div class="blog-grid">
 
     <!-- FEATURED -->
-    <div class="blog-card featured">
+    <div class="blog-card featured" data-category="Escrow Reconciliation">
       <div class="featured-content">
         <div class="featured-label">Featured Article</div>
         <span class="blog-tag">Escrow Reconciliation</span>
@@ -287,7 +283,7 @@
     </div>
 
     <!-- CARD 2 -->
-    <div class="blog-card">
+    <div class="blog-card" data-category="Banking &amp; Finance">
       <span class="blog-tag">Banking &amp; Finance</span>
       <h2>Are You Paying Too Much for Your Escrow Banking?</h2>
       <p>Many title agencies are on outdated banking arrangements that cost them thousands a year. Here's how to evaluate your setup and what to switch to.</p>
@@ -296,7 +292,7 @@
     </div>
 
     <!-- CARD 3 -->
-    <div class="blog-card">
+    <div class="blog-card" data-category="Escrow Reconciliation">
       <span class="blog-tag">Escrow Reconciliation</span>
       <h2>5 Signs Your Escrow Accounts Need a Clean-Up</h2>
       <p>Stale items, mystery balances, and old open files are more common than you'd think. Here's how to spot the warning signs before your next underwriter audit.</p>
@@ -305,7 +301,7 @@
     </div>
 
     <!-- CARD 4 -->
-    <div class="blog-card">
+    <div class="blog-card" data-category="Starting a Title Agency">
       <span class="blog-tag">Starting a Title Agency</span>
       <h2>Choosing Your Title Software: What Actually Matters</h2>
       <p>There are dozens of title production platforms. We break down what to prioritize — and which features are just sales pitches — when you're setting up shop.</p>
@@ -314,7 +310,7 @@
     </div>
 
     <!-- CARD 5 -->
-    <div class="blog-card">
+    <div class="blog-card" data-category="Banking &amp; Finance">
       <span class="blog-tag">Banking &amp; Finance</span>
       <h2>Interest on IOTA Accounts: What Title Agencies Should Know</h2>
       <p>IOTA accounts are required in Florida, but the rules around interest, reporting, and bank selection trip up even experienced agency owners. A plain-English explainer.</p>
@@ -352,11 +348,29 @@
   hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
   function closeMobile() { mobileMenu.classList.remove('open'); }
 
-  // Filter tabs (visual only — full filtering can be added when articles go live)
+  // Init: mark featured as visible on load
+  document.querySelector('.blog-card.featured').classList.add('featured-visible');
+
   document.querySelectorAll('.filter-tab').forEach(tab => {
     tab.addEventListener('click', () => {
       document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
       tab.classList.add('active');
+
+      const selected = tab.textContent.trim();
+      document.querySelectorAll('.blog-card').forEach(card => {
+        if (selected === 'All') {
+          card.style.display = '';
+        } else {
+          const cat = (card.dataset.category || '').replace(/&amp;/g, '&');
+          card.style.display = (cat === selected) ? '' : 'none';
+        }
+      });
+
+      // Toggle span class instead of inline style so media queries can override
+      const featured = document.querySelector('.blog-card.featured');
+      if (featured) {
+        featured.classList.toggle('featured-visible', featured.style.display !== 'none');
+      }
     });
   });
 </script>
